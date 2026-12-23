@@ -1,5 +1,5 @@
 ---
-title: "Gadget pour Mausritter"
+title: "Des Gadgets pour souris audacieuses, règle pour Mausritter"
 description: "Un système simple pour ajouter des gadgets à Mausritter et 6 gadgets prêts à être utilisés par des souris audacieuses."
 pubDate: '2026-12-22'
 tags: ["jdr, mausritter"]
