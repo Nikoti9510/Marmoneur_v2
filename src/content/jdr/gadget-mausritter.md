@@ -60,8 +60,7 @@ Durée : 2 gardes
 Coût : 1200p  
 *(Gadget par le mystérieux [grammar-oisif](https://grammar-oisif.fr/))*
 
-## Annexe 
-
+## Annexe
 **Condition** :  
 | Nom | Effet | Retrait |
 |:-------|:-----|:------------|
