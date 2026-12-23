@@ -61,10 +61,13 @@ Coût : 1200p
 *(Gadget par le mystérieux [grammar-oisif](https://grammar-oisif.fr/))*
 
 ## Annexe 
+
+**Condition** :  
 | Nom | Effet | Retrait |
 |:-------|:-----|:------------|
 | Blessure | Désavantage *FOR* et *DEX*. Prend deux cases d’inventaire. | Après un repos complet. |
 
+**Effets paranormaux** :  
 | d6 | Effet (dans un rayon de 5m autour des cristaux ou sur la créature affectée) |
 |:-------|:------------|
 | 1 | Le sol vibre et les petits objets jusqu’à la taille d’un mulot lévitent pendant d6 rounds. Une sauvegarde de *DEX* est nécessaire pour se déplacer dans une direction souhaitée. |
