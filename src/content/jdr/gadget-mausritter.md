@@ -63,13 +63,13 @@ Coût : 1200p
 ## Annexe 
 | Nom | Effet | Retrait |
 |:-------|:-----|:------------|
-| Blessure | Désavantage For et Dex. Prend deux cases d’inventaire. | Après un repos complet. |
+| Blessure | Désavantage *FOR* et *DEX*. Prend deux cases d’inventaire. | Après un repos complet. |
 
 | d6 | Effet (dans un rayon de 5m autour des cristaux ou sur la créature affectée) |
 |:-------|:------------|
-| 1 | Le sol vibre et les petits objets jusqu’à la taille d’un mulot lévitent pendant 1d6 rounds. Une sauvegarde de DEX est nécessaire pour se déplacer dans une direction souhaitée. |
-| 2 | La végétation pousse et grandit rapidement et de manière incontrôlable avant de flétrir en 1d6 rounds. |
-| 3 | Les insectes et autres petites créatures deviennent - (1d4)  [1] dociles ; [2] sentientes ; [3] invisibles ; [4] enragées - pendant 1d6 rounds. |
-| 4 | Les petits objets jusqu’à la taille d’un mulot sont attirés de manière incontrôlable en 1d3 round jusqu’à là source de magnétisme. Une sauvegarde de FOR est nécessaire pour y résister. |
-| 5 | Les créatures jusqu’à la taille d’un mulot perdent connaissance pendant 1d6 rounds. Pendant ce temps, elles agissent selon leurs instinct animals. |
-| 6 | Les créatures mutent et une partie de leurs corps se transforment en - (1d6) [1] crapaux ; [2] lézard ; [3] tortue ; [4] araignée ; [5] limace ; [6] rapace. |
+| 1 | Le sol vibre et les petits objets jusqu’à la taille d’un mulot lévitent pendant d6 rounds. Une sauvegarde de *DEX* est nécessaire pour se déplacer dans une direction souhaitée. |
+| 2 | La végétation pousse et grandit rapidement et de manière incontrôlable avant de flétrir en d6 rounds. |
+| 3 | Les insectes et autres petites créatures deviennent (d4)  [1] dociles ; [2] sentientes ; [3] invisibles ; [4] enragées - pendant d6 rounds. |
+| 4 | Les petits objets jusqu’à la taille d’un mulot sont attirés de manière incontrôlable en 1d3 round jusqu’à là source de magnétisme. Une sauvegarde de *FOR* est nécessaire pour y résister. |
+| 5 | Les créatures jusqu’à la taille d’un mulot perdent connaissance pendant d6 rounds. Pendant ce temps, elles agissent selon leurs instinct animals. |
+| 6 | Les créatures mutent et une partie de leurs corps se transforment en (d6) [1] crapaux ; [2] lézard ; [3] tortue ; [4] araignée ; [5] limace ; [6] rapace. |
