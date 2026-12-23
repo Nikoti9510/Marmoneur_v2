@@ -10,57 +10,55 @@ draft: false
 Les scientifiques développent et vendent des gadgets en tout genre, permettant aux rodentiens audacieux et en manque de foi d’obtenir des capacités spectaculaires. Pour utiliser un gadget, celui-ci doit être équipé dans une case de patte et/ou de corps, et une source d’énergie doit être présente dans une case de paquetage. 
 
 ### *Utilisation* 
-
 Après chaque utilisation d’un gadget, lancer *d6* pour savoir si la source d’énergie se décharge. *4-6* marquer un usage de la source d’énergie. *2-3* marquer un usage du gadget. Si une source d’énergie devient épuisée (tous ses points sont cochés), lancer *d6* sur la table d’effets paranormaux. 
 
 ### *Règle optionnelle*
-
 Lors du lancé de dé d'usage d’un gadget, si un *1* est obtenu, lancer *d6* sur la table d’effets paranormaux. Cela les rend encore plus aléatoires à utiliser, à ajouter si vous aimez la variance que cela apporte. 
 
-## Sources d'énergies : 
-**Pille** [_] [_] [_] 
-*Recharge* :
-Raccordé au générateur principal de Pont-Calme pendant une journée entière. 
+## Sources d'énergies
+**Pille** [\_] [\_] [\_]  
+*Recharge* :  
+Raccordé au générateur principal de Pont-Calme pendant une journée entière.  
 *(150p la journée, 120p avec la carte de fidélité !)*
 
-**Cristal** [_] [_]
-*Recharge* : 
-Ne peut pas être rechargé. 
+**Cristal** [\_] [\_]  
+*Recharge* :  
+Ne peut pas être rechargé.  
 *Ne pas jeter sur la voie publique.*
 
-## d6 Gadgets : 
-1. **Trotte papote** [_] [_] [_]
-*Une patte*
-Permet de communiquer avec un autre rodentien quelque soit la distance qui les séparent, tant que celui-ci possède aussi un Trotte papote.
+## d6 Gadgets
+1. **Trotte papote** [\_] [\_] [\_]  
+*Une patte*  
+Permet de communiquer avec un autre rodentien quelque soit la distance qui les séparent, tant que celui-ci possède aussi un Trotte papote.  
 Coût : 1000p
 
-2. **Lorgnon ténébreux** [_] [_] [_]
-*Une case de corps*
+2. **Lorgnon ténébreux** [\_] [\_] [\_]  
+*Une case de corps*  
 Pair de lunette super cool et mystérieuse, qui a aussi l’avantage de permettre à son porteur de se passer d’une torche, outils has been et démodée, pour voir dans la nuit. 
-Durée : 1 usage permet de voir dans l’obscurité pendant 6 tours.
+Durée : 1 usage permet de voir dans l’obscurité pendant 6 tours.  
 Coût : 600p
 
-3. **Cape miroitante** [_] [_] [_] 
-*Patte opposée et une case de corps ; annule 1 dommage*
+3. **Cape miroitante** [\_] [\_] [\_]  
+*Patte opposée et une case de corps ; annule 1 dommage*  
 Non activé, cette magnifique cape brille comme une boule à facette. Une fois alimentés, les miroirs qui la recouvrent laissent passer la lumière et rendent le porteur transparent. 
-Durée : 1 tour.
+Durée : 1 tour.  
 Coût : 1500p 
 
-4. **Arachnopède** [_] [_] [_]
-*Deux cases de corps*
-Gros sac à dos d’où sortent 8 pattes mécaniques articulées. Les gros crochets à leurs extrémités permettent à l’utilisateur de s’accrocher à toutes les surfaces avec aisance. également pratique pour passer au-dessus d’une file d’attente ou porter des sacs de courses.
+4. **Arachnopède** [\_] [\_] [\_]  
+*Deux cases de corps*  
+Gros sac à dos d’où sortent 8 pattes mécaniques articulées. Les gros crochets à leurs extrémités permettent à l’utilisateur de s’accrocher à toutes les surfaces avec aisance. également pratique pour passer au-dessus d’une file d’attente ou porter des sacs de courses.  
 Coût : 600p 
 
-5. **Pupuce électrisatrice** [_] [_] [_]
-*Une case de corps*
-Un microprocesseur raccordé à la colonne vertébrale par nos chirurgiens expérimentés lors d’une opération garantie sans douleur (cinq client sur six en ressortent sans séquelles psychologiques !). Un câble relié à la puce permet d’actionner la pupuce à tout moment, permettant à son heureux propriétaire d’obtenir une force de rat et d’ignorer la fatigue. *FOR* +4 pendant 1 tour et supprime toutes les conditions, ensuite gain de la condition *Blessure*.
+5. **Pupuce électrisatrice** [\_] [\_] [\_]  
+*Une case de corps*  
+Un microprocesseur raccordé à la colonne vertébrale par nos chirurgiens expérimentés lors d’une opération garantie sans douleur (cinq client sur six en ressortent sans séquelles psychologiques !). Un câble relié à la puce permet d’actionner la pupuce à tout moment, permettant à son heureux propriétaire d’obtenir une force de rat et d’ignorer la fatigue. *FOR* +4 pendant 1 tour et supprime toutes les conditions, ensuite gain de la condition *Blessure*.  
 Coût : 300p  
 
-6. **Girouette à Patounes Sûres** [_] [_] [_]
-*Patte opposée et une case de corps*
+6. **Girouette à Patounes Sûres** [\_] [\_] [\_]  
+*Patte opposée et une case de corps*  
 Casque conique constitué d’une grande antenne en métal entourée d’une résistance qui monte en spirale et qui se termine par un cristal magique à son sommet. La “girouette” est reliée par un câble à un pendule tenu dans une main. Il suffit de donner une destination à ce gadget pour que celui-ci vous guide à l’aide d’une lumière. 
-Durée : 2 gardes
-Coût : 1200p
+Durée : 2 gardes  
+Coût : 1200p  
 *(Gadget par le mystérieux [grammar-oisif](https://grammar-oisif.fr/))*
 
 ## Annexe 
