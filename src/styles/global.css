@@ -169,10 +169,11 @@ utilities;
   }
 
   body {
+    --space: 3rem;
     margin: auto;
     display: grid;
+    row-gap: var(--space, 1.5rem);
     max-inline-size: var(--content-width, 100ch);
-    --space: 3rem;
   }
 
   h1 {
