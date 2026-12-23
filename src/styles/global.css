@@ -223,27 +223,6 @@ utilities;
   .stack:only-child {
     block-size: 100%;
   }
-
-  /* POST GRID */
-  .post-grid {
-    --max-content-width: var(--post-width, 55ch);
-    --breakout-difference: 1;
-    /* Compute total allowed grid width to `--breakout-difference` larger than content area */
-    --breakout-grid-width: calc(var(--max-content-width) + (var(--max-content-width) * var(--breakout-difference)));
-    grid-template-columns: [grid-start] 1fr [content-start] minmax(min(100%, var(--max-content-width)), 3fr) [content-end] 1fr [grid-end];
-    width: min(100%, var(--breakout-grid-width) - var(--space, 1rem));
-    row-gap: var(--space, 1rem);
-    container-name: post-grid;
-    container-type: inline-size;
-  }
-
-  .post-grid>*:not(.breakout) {
-    grid-column: content;
-  }
-
-  .post-grid>*.breakout {
-    grid-column: grid-start / content-end;
-  }
 }
 
 @layer blog {
@@ -273,9 +252,26 @@ utilities;
     }
   }
 
-  .post {
+  .post-grid {
     --space: 1.25rem;
     position: relative;
+    --max-content-width: var(--post-width, 55ch);
+    --breakout-difference: 1;
+    /* Compute total allowed grid width to `--breakout-difference` larger than content area */
+    --breakout-grid-width: calc(var(--max-content-width) + (var(--max-content-width) * var(--breakout-difference)));
+    grid-template-columns: [grid-start] 1fr [content-start] minmax(min(100%, var(--max-content-width)), 3fr) [content-end] 1fr [grid-end];
+    width: min(100%, var(--breakout-grid-width) - var(--space, 1rem));
+    row-gap: var(--space, 1rem);
+    container-name: post-grid;
+    container-type: inline-size;
+
+    &>*:not(.breakout) {
+      grid-column: content;
+    }
+
+    &>*.breakout {
+      grid-column: grid-start / content-end;
+    }
 
     /* post header */
     & .post-header {
