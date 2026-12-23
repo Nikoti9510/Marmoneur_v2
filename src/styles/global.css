@@ -172,6 +172,7 @@ utilities;
     margin: auto;
     display: grid;
     max-inline-size: var(--content-width, 100ch);
+    --space: 3rem;
   }
 
   h1 {
