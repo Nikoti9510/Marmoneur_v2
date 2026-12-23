@@ -134,7 +134,7 @@ utilities;
     --line-height__body: 1.7;
     --line-height__special: 1.3;
     --line-height__title: 1.1;
-    --max-content-width: 100ch;
+    --content-width: 100ch;
     --post-width: 55ch;
     --radius: 3px;
     --shadow: 8px 8px var(--titles-color);
@@ -171,7 +171,7 @@ utilities;
   main {
     margin: auto;
     display: grid;
-    max-inline-size: var(--max-content-width, 100ch);
+    max-inline-size: var(--content-width, 100ch);
   }
 
   h1 {
