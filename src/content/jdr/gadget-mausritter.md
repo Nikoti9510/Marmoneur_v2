@@ -32,13 +32,13 @@ Coût : 1000p
 
 2. **Lorgnon ténébreux** [\_] [\_] [\_]  
 *Une case de corps*  
-Paire de lunettes super cool et mystérieuse, qui a aussi l’avantage de permettre à son porteur de se passer d’une torche, outil *has been* et démodé, pour voir dans la nuit. 
+Paire de lunettes super cool et mystérieuse, qui a aussi l’avantage de permettre à son porteur de se passer d’une torche, outil *has been* et démodé, pour voir dans la nuit.  
 Durée : 1 usage permet de voir dans l’obscurité pendant 6 tours.  
 Coût : 600p
 
 3. **Cape miroitante** [\_] [\_] [\_]  
 *Patte opposée et une case de corps ; annule 1 dommage*  
-Non activée, cette magnifique cape brille comme une boule à facettes. Une fois alimentés, les miroirs qui la recouvrent laissent passer la lumière et rendent le porteur transparent. 
+Non activée, cette magnifique cape brille comme une boule à facettes. Une fois alimentés, les miroirs qui la recouvrent laissent passer la lumière et rendent le porteur transparent.  
 Durée : 1 tour.  
 Coût : 1500p 
 
@@ -49,12 +49,13 @@ Coût : 600p
 
 5. **Pupuce électrisatrice** [\_] [\_] [\_]  
 *Une case de corps*  
-Un microprocesseur raccordé à la colonne vertébrale par nos chirurgiens expérimentés lors d’une opération garantie sans douleur (cinq clients sur six en ressortent sans séquelles psychologiques !). Un câble relié à la pupuce permet de l’actionner à tout moment, permettant à son heureux propriétaire d’obtenir une force de rat et d’ignorer la fatigue. *FOR* +4 pendant 1 tour et supprime toutes les conditions, ensuite gain de la condition *Blessure*.  
+Un microprocesseur raccordé à la colonne vertébrale par nos chirurgiens expérimentés lors d’une opération garantie sans douleur (cinq clients sur six en ressortent sans séquelles psychologiques !). Un câble relié à la pupuce permet de l’actionner à tout moment, permettant à son heureux propriétaire d’obtenir une force de rat et d’ignorer la fatigue.  
+*FOR* +4 pendant 1 tour et supprime toutes les conditions, ensuite gain de la condition *Blessure*.  
 Coût : 300p  
 
 6. **Girouette à Patounes Sûres** [\_] [\_] [\_]  
 *Patte opposée et une case de corps*  
-Casque conique constitué d’une grande antenne en métal entourée d’une résistance qui monte en spirale et qui se termine par un cristal magique à son sommet. La “girouette” est reliée par un câble à un pendule tenu dans une main. Il suffit de donner une destination à ce gadget pour que celui-ci vous guide à l’aide d’une lumière. 
+Casque conique constitué d’une grande antenne en métal entourée d’une résistance qui monte en spirale et qui se termine par un cristal magique à son sommet. La “girouette” est reliée par un câble à un pendule tenu dans une main. Il suffit de donner une destination à ce gadget pour que celui-ci vous guide à l’aide d’une lumière.  
 Durée : 2 gardes  
 Coût : 1200p  
 *(Gadget par le mystérieux [grammar-oisif](https://grammar-oisif.fr/))*
