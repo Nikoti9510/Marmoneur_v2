@@ -10,7 +10,7 @@ draft: false
 Les scientifiques et bricoleurs développent et vendent des gadgets en tout genre, permettant aux rodentiens audacieux et en manque de foi d’obtenir des capacités spectaculaires. Pour utiliser un gadget, celui-ci doit être équipé dans une case de patte et/ou de corps, et une source d’énergie doit être présente dans une case de paquetage. 
 
 **Utilisation** :  
-Après chaque utilisation d’un gadget, lancer *d6* pour savoir si la source d’énergie se décharge. *4-6* marquer un usage de la source d’énergie. *2-3* marquer un usage du gadget. Si une source d’énergie devient épuisée (tous ses points sont cochés), lancer *d6* sur la table des effets paranormaux. 
+Après chaque utilisation d’un gadget, lancer *d6* pour savoir si la source d’énergie se décharge. *4-6* marque un usage de la source d’énergie. *2-3* marque un usage du gadget. Si une source d’énergie devient épuisée (tous ses points sont cochés), lancer *d6* sur la table des effets paranormaux. 
 
 **Règle optionnelle** :  
 Lors du lancer de dé d'usage d’un gadget, si un *1* est obtenu, lancer *d6* sur la table d’effets paranormaux. Cela les rend encore plus aléatoires à utiliser ; à ajouter si vous aimez la variance que cela apporte. 
