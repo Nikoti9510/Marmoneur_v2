@@ -9,21 +9,19 @@ draft: false
 ## Fonctionnement des *Gadgets*
 Les scientifiques développent et vendent des gadgets en tout genre, permettant aux rodentiens audacieux et en manque de foi d’obtenir des capacités spectaculaires. Pour utiliser un gadget, celui-ci doit être équipé dans une case de patte et/ou de corps, et une source d’énergie doit être présente dans une case de paquetage. 
 
-### *Utilisation* 
+**Utilisation** :  
 Après chaque utilisation d’un gadget, lancer *d6* pour savoir si la source d’énergie se décharge. *4-6* marquer un usage de la source d’énergie. *2-3* marquer un usage du gadget. Si une source d’énergie devient épuisée (tous ses points sont cochés), lancer *d6* sur la table d’effets paranormaux. 
 
-### *Règle optionnelle*
+**Règle optionnelle** :  
 Lors du lancé de dé d'usage d’un gadget, si un *1* est obtenu, lancer *d6* sur la table d’effets paranormaux. Cela les rend encore plus aléatoires à utiliser, à ajouter si vous aimez la variance que cela apporte. 
 
 ## Sources d'énergies
 **Pille** [\_] [\_] [\_]  
-*Recharge* :  
-Raccordé au générateur principal de Pont-Calme pendant une journée entière.  
+*Recharge* : Raccordé au générateur principal de Pont-Calme pendant une journée entière.  
 *(150p la journée, 120p avec la carte de fidélité !)*
 
 **Cristal** [\_] [\_]  
-*Recharge* :  
-Ne peut pas être rechargé.  
+*Recharge* : Ne peut pas être rechargé.  
 *Ne pas jeter sur la voie publique.*
 
 ## d6 Gadgets
