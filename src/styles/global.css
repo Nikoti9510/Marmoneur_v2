@@ -206,7 +206,6 @@ utilities;
 }
 
 @layer layout {
-
   /* STACK */
   .stack {
     display: flex;
@@ -250,7 +249,7 @@ utilities;
       display: grid;
       grid-column: 1 / -1;
       grid-template-columns: subgrid;
-      margin-block-end: 5rem;
+      margin-block-end: 2rem;
     }
   }
 
