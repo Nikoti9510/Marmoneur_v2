@@ -168,7 +168,7 @@ utilities;
     color: var(--texts-color);
   }
 
-  main {
+  body {
     margin: auto;
     display: grid;
     max-inline-size: var(--content-width, 100ch);
@@ -255,6 +255,8 @@ utilities;
   .post-grid {
     --space: 1.25rem;
     position: relative;
+    margin: auto;
+    display: grid;
     --max-content-width: var(--post-width, 55ch);
     --breakout-difference: 1;
     /* Compute total allowed grid width to `--breakout-difference` larger than content area */
@@ -265,7 +267,7 @@ utilities;
     container-name: post-grid;
     container-type: inline-size;
 
-    &>*:not(.breakout) {
+    &>*:not(.breakout, .post-header) {
       grid-column: content;
     }
 
