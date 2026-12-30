@@ -27,7 +27,7 @@ const AllPublishedPost = await getPosts();
 ---
 
 <Layout>
-  <Debug answer={AllPublishedPost} />
+  <Debug {AllPublishedPost} />
   {  
     AllPublishedPost.map((posts: Post) => (
       <li>
