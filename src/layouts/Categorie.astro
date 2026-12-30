@@ -34,11 +34,11 @@ const posts = await getCollection('categorie', ({ data }) => {
 
 <Layout>
   <Debug {posts} />
-  {  
+  <!-- {  
     AllPublishedPost.map((posts: Post) => (
       <li>
         <a href={`/${categorie}/${posts.slug}`}>{posts.data.title}</a>
       </li>
     ))
-  }
+  } -->
 </Layout>
