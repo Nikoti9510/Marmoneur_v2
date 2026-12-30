@@ -1,5 +1,8 @@
 ---
 import { getCollection, type CollectionEntry} from "astro:content";
+
+import { Debug } from "astro:components";
+
 import Layout from "../layouts/Layout.astro";
 const { categorie } = Astro.props;
 
@@ -21,12 +24,11 @@ export async function getPosts() {
   return posts.sort(byNewest);
 }
 const AllPublishedPost = await getPosts();
-
-console.log(AllPublishedPost);
 ---
 
 <Layout>
-  {
+  <Debug answer={AllPublishedPost} />
+  {  
     AllPublishedPost.map((posts: Post) => (
       <li>
         <a href={`/${categorie}/${posts.slug}`}>{posts.data.title}</a>
