@@ -15,7 +15,6 @@ export async function getPosts(c: any) {
   return posts.sort(byNewest);
 }
 const AllPublishedPost = await getPosts(categorie);
-
 ---
 
 <Layout>
