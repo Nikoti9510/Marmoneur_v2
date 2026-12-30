@@ -36,7 +36,7 @@ const tech = defineCollection({
 	}),
 })
 
-const autres = defineCollection({
+const divers = defineCollection({
 	type: "content",
 	schema: z.object({
 		title: z.string(),
@@ -48,4 +48,4 @@ const autres = defineCollection({
 	}),
 })
 
-export const collections = { jdr, politique, tech, autres };
+export const collections = { jdr, politique, tech, divers };
