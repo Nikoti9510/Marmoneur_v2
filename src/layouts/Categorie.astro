@@ -2,16 +2,18 @@
 import { getCollection } from "astro:content";
 import Layout from "../layouts/Layout.astro";
 const { categorie } = Astro.props;
+
 const posts = await getCollection(categorie, ({ data }) => {
   return data.draft === false;
 });
+const sortedPosts = posts.sort((a, b) => Date.parse(b.data.publishDate) - Date.parse(a.data.publishDate));
 ---
 
 <Layout>
   {
-    posts.map((post) => (
+    posts.map((sortedPosts) => (
       <li>
-        <a href={`/${categorie}/${post.slug}`}>{post.data.title}</a>
+        <a href={`/${categorie}/${sortedPosts.slug}`}>{sortedPosts.data.title}</a>
       </li>
     ))
   }
