@@ -10,9 +10,6 @@ const feedItems = await getFeedItems(feedName, feedUrls);
 
 <Layout>
   <header class="post-header">
-    <div class="meta">
-      <a class="back" href="/"><i class="arrow">←</i>Retour à l'accueil</a>
-    </div>
     <h1>{feedName}</h1>
   </header>
     {feedItems.length === 0 ? (
