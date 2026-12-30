@@ -10,6 +10,7 @@ const posts = await getCollection(categorie, ({ data }) => {
 */
 
 type Post = CollectionEntry<'categorie'>;
+
 export const byNewest = (a: Post, b: Post) =>
   b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id);
 
@@ -19,7 +20,7 @@ export async function getPosts() {
   });
   return posts.sort(byNewest);
 }
-const AllPublishedPost = getPosts();
+const AllPublishedPost = await getPosts();
 
 ---
 
