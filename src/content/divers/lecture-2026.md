@@ -39,7 +39,7 @@ draft: false
 
 -- 
 
-Pas grand chose à final, mais quelques beaux pavés.
+Pas grand chose au final, mais quelques beaux pavés dans la liste. 
 - Mon favori non-fiction : Pour une pensée systémique - *Donella H. Meadows*
 - Mon favori fiction : La maison noire - *Yusuke Kishi*
 - Mon favori JDR : Eat the Riech - *Grant Howitt*  
