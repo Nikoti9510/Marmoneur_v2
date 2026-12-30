@@ -9,7 +9,7 @@ const posts = await getCollection(categorie, ({ data }) => {
 });
 */
 
-type Post = CollectionEntry<'categorie'>;
+type Post = CollectionEntry<typeof categorie>;
 
 export const byNewest = (a: Post, b: Post) =>
   b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id);
