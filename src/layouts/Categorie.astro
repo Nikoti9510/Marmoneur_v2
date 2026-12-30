@@ -12,22 +12,28 @@ const posts = await getCollection(categorie, ({ data }) => {
 });
 */
 
-type Post = CollectionEntry<'categorie'>;
+// type Post = CollectionEntry<'categorie'>;
 
-export const byNewest = (a: Post, b: Post) =>
-  b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id);
+// export const byNewest = (a: Post, b: Post) =>
+//   b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id);
 
-export async function getPosts() {
-  const posts = await getCollection('categorie', ({ data }) => {
+// export async function getPosts() {
+//   const posts = await getCollection('categorie', ({ data }) => {
+//     return data.draft === false;
+//   });
+//   return posts.sort(byNewest);
+// }
+// const AllPublishedPost = await getPosts();
+
+
+const posts = await getCollection('categorie', ({ data }) => {
     return data.draft === false;
   });
-  return posts.sort(byNewest);
-}
-const AllPublishedPost = await getPosts();
+
 ---
 
 <Layout>
-  <Debug {AllPublishedPost} />
+  <Debug {posts} />
   {  
     AllPublishedPost.map((posts: Post) => (
       <li>
