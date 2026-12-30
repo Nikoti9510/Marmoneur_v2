@@ -8,7 +8,6 @@ picture {
   max-width: 100%;
   display: block;
   height: fit-content;
-  border-radius: var(--radius);
 }
 
 /* Imgs */
@@ -16,12 +15,9 @@ figure {
   margin-inline: 0;
 
   & figcaption {
-    color: var(--captions-color);
     margin-inline-start: .5rem;
     margin-block-start: .5rem;
     font-style: italic;
-    font-size: var(--font-size_small);
-    line-height: var(--line-height__special);
     position: relative;
 
     &::before {
@@ -33,14 +29,11 @@ figure {
 
 /* Tables */
 table {
-  border-radius: var(--radius);
   border-collapse: collapse;
   text-align: start;
   font-variant-numeric: tabular-nums;
-  border-radius: var(--radius);
 
   & thead {
-    background-color: var(--background-accent);
     border-bottom: solid .25rem currentColor;
 
     & th {
@@ -59,11 +52,9 @@ table {
   & :is(tr, td, th) {
     padding: 0.5rem;
     vertical-align: top;
-    line-height: var(--line-height__special);
   }
 
   & caption {
-    color: var(--captions-color);
     margin-inline-start: .5rem;
     margin-block-end: .5rem;
     font-style: italic;
@@ -84,25 +75,21 @@ table {
   border-top: solid .5rem currentColor;
   padding-block-start: .5rem;
 }
-}
 
 /* Anchors */
 &>a {
   text-decoration: none;
   position: relative;
 }
-
 &>a::before {
   content: "⩉";
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
   left: -1.5ch;
-  color: var(--background-accent);
   opacity: 0;
   transition: ease-in-out .1s;
 }
-
 &:hover>a::before {
   opacity: 1;
 }
@@ -111,7 +98,6 @@ table {
 .overflow-container {
   overflow: auto;
 }
-
 .visibility-hidden,
 .sr-only {
   position: absolute;
