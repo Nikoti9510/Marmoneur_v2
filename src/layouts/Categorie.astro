@@ -26,9 +26,7 @@ const posts = await getCollection(categorie, ({ data }) => {
 // const AllPublishedPost = await getPosts();
 
 
-const posts = await getCollection('categorie', ({ data }) => {
-    return data.draft === false;
-  });
+const posts = await getCollection('categorie');
 
 ---
 
