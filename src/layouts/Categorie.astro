@@ -13,7 +13,7 @@ export const byNewest = (a: any, b: any) =>
   b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id);
 
 export async function getPosts() {
-  const posts = await getCollection(categorie, ({ data }) => {
+  const posts = await getCollection('categorie', ({ data }) => {
     return data.draft === false;
   });
   return posts.sort(byNewest);
