@@ -18,7 +18,7 @@ const posts = await getCollection(categorie, ({ data }) => {
 //   b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id);
 
 // export async function getPosts() {
-//   const posts = await getCollection('categorie', ({ data }) => {
+//   const posts = await getCollection(categorie, ({ data }) => {
 //     return data.draft === false;
 //   });
 //   return posts.sort(byNewest);
@@ -26,7 +26,7 @@ const posts = await getCollection(categorie, ({ data }) => {
 // const AllPublishedPost = await getPosts();
 
 
-const posts = await getCollection('categorie');
+const posts = await getCollection(categorie);
 
 ---
 
