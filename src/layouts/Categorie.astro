@@ -1,8 +1,5 @@
 ---
 import { getCollection, type CollectionEntry} from "astro:content";
-
-import { Debug } from "astro:components";
-
 import Layout from "../layouts/Layout.astro";
 const { categorie } = Astro.props;
 
@@ -12,31 +9,27 @@ const posts = await getCollection(categorie, ({ data }) => {
 });
 */
 
-// type Post = CollectionEntry<'categorie'>;
+type Post = CollectionEntry<'categorie'>;
 
-// export const byNewest = (a: Post, b: Post) =>
-//   b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id);
+export const byNewest = (a: Post, b: Post) =>
+  b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id);
 
-// export async function getPosts() {
-//   const posts = await getCollection(categorie, ({ data }) => {
-//     return data.draft === false;
-//   });
-//   return posts.sort(byNewest);
-// }
-// const AllPublishedPost = await getPosts();
-
-
-const posts = await getCollection(categorie);
+export async function getPosts() {
+  const posts = await getCollection(categorie, ({ data }) => {
+    return data.draft === false;
+  });
+  return posts.sort(byNewest);
+}
+const AllPublishedPost = await getPosts();
 
 ---
 
 <Layout>
-  <Debug {posts} />
-  <!-- {  
+  {  
     AllPublishedPost.map((posts: Post) => (
       <li>
         <a href={`/${categorie}/${posts.slug}`}>{posts.data.title}</a>
       </li>
     ))
-  } -->
+  }
 </Layout>
