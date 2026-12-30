@@ -2,3 +2,124 @@ body {
   margin: auto;
   max-inline-size: 70ch;
 }
+
+img,
+picture {
+  max-width: 100%;
+  display: block;
+  height: fit-content;
+  border-radius: var(--radius);
+}
+
+/* Imgs */
+figure {
+  margin-inline: 0;
+
+  & figcaption {
+    color: var(--captions-color);
+    margin-inline-start: .5rem;
+    margin-block-start: .5rem;
+    font-style: italic;
+    font-size: var(--font-size_small);
+    line-height: var(--line-height__special);
+    position: relative;
+
+    &::before {
+      content: "—";
+      margin-inline-end: .5rem;
+    }
+  }
+}
+
+/* Tables */
+table {
+  border-radius: var(--radius);
+  border-collapse: collapse;
+  text-align: start;
+  font-variant-numeric: tabular-nums;
+  border-radius: var(--radius);
+
+  & thead {
+    background-color: var(--background-accent);
+    border-bottom: solid .25rem currentColor;
+
+    & th {
+      min-width: 15ch;
+    }
+  }
+
+  & :is(tbody, thead)>tr> :is(td, th)+ :is(td, th) {
+    border-left: solid 1px currentColor;
+  }
+
+  & tbody>tr+tr {
+    border-top: solid 1px currentColor;
+  }
+
+  & :is(tr, td, th) {
+    padding: 0.5rem;
+    vertical-align: top;
+    line-height: var(--line-height__special);
+  }
+
+  & caption {
+    color: var(--captions-color);
+    margin-inline-start: .5rem;
+    margin-block-end: .5rem;
+    font-style: italic;
+    font-size: 1rem;
+    position: relative;
+    text-align: start;
+
+    &::before {
+      content: "—";
+      margin-inline-end: .5rem;
+    }
+  }
+}
+
+/* Notes de bas de page */
+& .footnotes {
+  margin-block-start: 6rem;
+  border-top: solid .5rem currentColor;
+  padding-block-start: .5rem;
+}
+}
+
+/* Anchors */
+&>a {
+  text-decoration: none;
+  position: relative;
+}
+
+&>a::before {
+  content: "⩉";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -1.5ch;
+  color: var(--background-accent);
+  opacity: 0;
+  transition: ease-in-out .1s;
+}
+
+&:hover>a::before {
+  opacity: 1;
+}
+
+/* utilities */
+.overflow-container {
+  overflow: auto;
+}
+
+.visibility-hidden,
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  /* Legacy property for Internet Explorer */
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
